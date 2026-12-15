@@ -22,7 +22,7 @@ const args = process.argv.slice(2);
 const cdnUrlArg = args.find((a) => a.startsWith("--cdn-url="))?.split("=")[1];
 const CDN_BASE_URL = (cdnUrlArg || "https://cdn.aicart.store/fonts").replace(/\/+$/, "");
 const INCLUDE_ALL_SUBSETS = args.includes("--all-subsets");
-const ALLOWED_SUBSETS = new Set(["latin", "latin-ext", "bengali"]);
+const ALLOWED_SUBSETS = new Set(["latin", "latin-ext", "bengali", "arabic"]);
 
 const OUTPUT_DIR = path.join(__dirname, "dist", "fonts");
 const CONCURRENCY = 6;
@@ -49,6 +49,7 @@ export const CURATED_FONTS = [
   { family: "Oxanium", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Antic", category: "sans-serif", weights: ["400"], variable: false },
   { family: "Syne", category: "display", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Noto Sans Arabic", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
 
   // Serif
   { family: "Lora", category: "serif", weights: ["400", "500", "600", "700"], variable: true },
