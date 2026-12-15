@@ -4,11 +4,11 @@
  *
  * Downloads curated e-commerce fonts (.woff2 + @font-face CSS) from Bunny Fonts
  * (https://fonts.bunny.net) and rewrites URLs for self-hosting on Cloudflare R2
- * at https://cdn.aicart.store/fonts/<slug>/font.css
+ * at https://cdn.hivezar.com/fonts/<slug>/font.css
  *
  * Usage:
  *   node fonts-cdn/download-bunny-fonts.mjs
- *   node fonts-cdn/download-bunny-fonts.mjs --cdn-url=https://cdn.aicart.store/fonts
+ *   node fonts-cdn/download-bunny-fonts.mjs --cdn-url=https://cdn.hivezar.com/fonts
  *   node fonts-cdn/download-bunny-fonts.mjs --all-subsets
  */
 
@@ -20,7 +20,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const args = process.argv.slice(2);
 const cdnUrlArg = args.find((a) => a.startsWith("--cdn-url="))?.split("=")[1];
-const CDN_BASE_URL = (cdnUrlArg || "https://cdn.aicart.store/fonts").replace(/\/+$/, "");
+const CDN_BASE_URL = (cdnUrlArg || "https://cdn.hivezar.com/fonts").replace(/\/+$/, "");
 const INCLUDE_ALL_SUBSETS = args.includes("--all-subsets");
 const ALLOWED_SUBSETS = new Set(["latin", "latin-ext", "bengali", "arabic"]);
 

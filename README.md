@@ -1,6 +1,6 @@
-# AI Cart Self-Hosted Fonts (`https://cdn.aicart.store/fonts`)
+# AI Cart Self-Hosted Fonts (`https://cdn.hivezar.com/fonts`)
 
-This folder contains the downloader script that fetches our 34 curated e-commerce font families (`.woff2` binaries + `@font-face` CSS) from [Bunny Fonts](https://fonts.bunny.net) and rewrites all URLs for self-hosting on Cloudflare R2 at **`https://cdn.aicart.store/fonts`**.
+This folder contains the downloader script that fetches our 34 curated e-commerce font families (`.woff2` binaries + `@font-face` CSS) from [Bunny Fonts](https://fonts.bunny.net) and rewrites all URLs for self-hosting on Cloudflare R2 at **`https://cdn.hivezar.com/fonts`**.
 
 ## 1. Download Fonts Locally
 
@@ -29,9 +29,9 @@ fonts-cdn/dist/fonts/
 ```
 
 Each `<slug>/font.css` contains `font-display: swap` and points directly to:
-`https://cdn.aicart.store/fonts/<slug>/<filename>.woff2`
+`https://cdn.hivezar.com/fonts/<slug>/<filename>.woff2`
 
-## 2. Upload to Cloudflare R2 (`https://cdn.aicart.store/fonts`)
+## 2. Upload to Cloudflare R2 (`https://cdn.hivezar.com/fonts`)
 
 ### Option A: Using `rclone` (Recommended for fast bulk upload)
 Assuming an R2 remote named `r2` and bucket name `aicart-cdn`:
@@ -50,5 +50,5 @@ aws s3 sync ./fonts-cdn/dist/fonts s3://aicart-cdn/fonts \
   --cache-control "public, max-age=31536000, immutable"
 ```
 
-> **CORS Requirement on Cloudflare R2**: Ensure the `aicart-cdn` bucket (`https://cdn.aicart.store`) has CORS `Access-Control-Allow-Origin: *` (or `GET`/`HEAD` allowed) so browsers allow cross-origin `@font-face` `.woff2` loading across custom merchant domains.
+> **CORS Requirement on Cloudflare R2**: Ensure the `aicart-cdn` bucket (`https://cdn.hivezar.com`) has CORS `Access-Control-Allow-Origin: *` (or `GET`/`HEAD` allowed) so browsers allow cross-origin `@font-face` `.woff2` loading across custom merchant domains.
 
