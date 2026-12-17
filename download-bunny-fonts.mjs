@@ -28,7 +28,7 @@ const OUTPUT_DIR = path.join(__dirname, "dist", "fonts");
 const CONCURRENCY = 6;
 
 /**
- * Curated E-Commerce Font Catalog (34 families across sans-serif, serif, monospace, display, handwriting).
+ * Curated E-Commerce Font Catalog (35 families across sans-serif, serif, monospace, display, handwriting).
  * Matches all built-in theme presets, AI Storefront Copilot recommendations, and Theme Editor options.
  */
 export const CURATED_FONTS = [

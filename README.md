@@ -1,6 +1,6 @@
 # AI Cart Self-Hosted Fonts (`https://cdn.hivezar.com/fonts`)
 
-This folder contains the downloader script that fetches our 34 curated e-commerce font families (`.woff2` binaries + `@font-face` CSS) from [Bunny Fonts](https://fonts.bunny.net) and rewrites all URLs for self-hosting on Cloudflare R2 at **`https://cdn.hivezar.com/fonts`**.
+This folder contains the downloader script that fetches our 35 curated e-commerce font families (`.woff2` binaries + `@font-face` CSS) from [Bunny Fonts](https://fonts.bunny.net) and rewrites all URLs for self-hosting on Cloudflare R2 at **`https://cdn.hivezar.com/fonts`**.
 
 ## 1. Download Fonts Locally
 
@@ -25,7 +25,7 @@ fonts-cdn/dist/fonts/
 ├── plus-jakarta-sans/
 │   ├── font.css
 │   └── *.woff2
-└── ... (34 font families)
+└── ... (35 font families)
 ```
 
 Each `<slug>/font.css` contains `font-display: swap` and points directly to:
