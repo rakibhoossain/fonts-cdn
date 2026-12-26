@@ -1,0 +1,10 @@
+{
+  "name": "aicart-fonts-cdn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "download": "node download-bunny-fonts.mjs",
+    "upload": "go run .",
+    "sync": "node download-bunny-fonts.mjs && go run ."
+  }
+}

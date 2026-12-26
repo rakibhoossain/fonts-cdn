@@ -28,12 +28,13 @@ const OUTPUT_DIR = path.join(__dirname, "dist", "fonts");
 const CONCURRENCY = 6;
 
 /**
- * Curated E-Commerce Font Catalog (35 families across sans-serif, serif, monospace, display, handwriting).
+ * Curated E-Commerce Font Catalog (60 families across sans-serif, serif, monospace, display, handwriting).
  * Matches all built-in theme presets, AI Storefront Copilot recommendations, and Theme Editor options.
  */
 export const CURATED_FONTS = [
   // Sans-Serif
   { family: "Inter", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Jost", category: "sans-serif", weights: ["300", "400", "500", "600", "700"], variable: true },
   { family: "Plus Jakarta Sans", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "DM Sans", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Geist", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
@@ -48,7 +49,24 @@ export const CURATED_FONTS = [
   { family: "Space Grotesk", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Oxanium", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Antic", category: "sans-serif", weights: ["400"], variable: false },
+  { family: "Lato", category: "sans-serif", weights: ["300", "400", "700"], variable: false },
+  { family: "Nunito", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Nunito Sans", category: "sans-serif", weights: ["300", "400", "500", "600", "700"], variable: true },
+  { family: "Raleway", category: "sans-serif", weights: ["300", "400", "500", "600", "700"], variable: true },
+  { family: "Figtree", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Sora", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Rubik", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Mulish", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Barlow", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: false },
+  { family: "Archivo", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Urbanist", category: "sans-serif", weights: ["300", "400", "500", "600", "700"], variable: true },
+  { family: "Bricolage Grotesque", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Tenor Sans", category: "sans-serif", weights: ["400"], variable: false },
+  { family: "Hind Siliguri", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: false },
+  { family: "Noto Sans Bengali", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Syne", category: "display", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Oswald", category: "display", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Bebas Neue", category: "display", weights: ["400"], variable: false },
   { family: "Noto Sans Arabic", category: "sans-serif", weights: ["400", "500", "600", "700"], variable: true },
 
   // Serif
@@ -58,6 +76,13 @@ export const CURATED_FONTS = [
   { family: "Source Serif 4", category: "serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Libre Baskerville", category: "serif", weights: ["400", "700"], variable: false },
   { family: "Cormorant Garamond", category: "serif", weights: ["400", "500", "600", "700"], variable: false },
+  { family: "Cormorant", category: "serif", weights: ["300", "400", "500", "600", "700"], variable: true },
+  { family: "DM Serif Display", category: "serif", weights: ["400"], variable: false },
+  { family: "Fraunces", category: "serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Bodoni Moda", category: "serif", weights: ["400", "500", "600", "700"], variable: true },
+  { family: "Prata", category: "serif", weights: ["400"], variable: false },
+  { family: "Marcellus", category: "serif", weights: ["400"], variable: false },
+  { family: "EB Garamond", category: "serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Instrument Serif", category: "serif", weights: ["400"], variable: false },
   { family: "Crimson Pro", category: "serif", weights: ["400", "500", "600", "700"], variable: true },
   { family: "Cinzel", category: "display", weights: ["400", "500", "600", "700"], variable: true },
